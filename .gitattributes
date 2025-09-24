@@ -1,0 +1,7 @@
+# Ensure text files use consistent line endings
+* text=auto
+# Explicitly use LF for specific file types
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+LICENSE text eol=lf
